@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lunora — فروشگاه",
+      "hasCanvas": false,
+      "bodyTextLen": 1486,
+      "bodyTextHash": "3b7cab59c3242cf72f2be1505d79399634eb863c8eeb7a676504bc014aa80267",
+      "bodyTextPrefix": "رفتن به محتوا ارسال رایگان بالای ۶,۰۰۰,۰۰۰ تومان · پرداخت در محل",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lunora — فروشگاه",
+      "hasCanvas": false,
+      "bodyTextLen": 1464,
+      "bodyTextHash": "a31e9d111697436c0a5ae9760929ea01091132ceada1e9e6f8a1fb291f18b5a7",
+      "bodyTextPrefix": "رفتن به محتوا ارسال رایگان بالای ۶,۰۰۰,۰۰۰ تومان · پرداخت در محل",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
